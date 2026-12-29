@@ -15,7 +15,6 @@ Auto-generate an llms.txt file for AI search engines and log AI crawler visits (
 Bramesh AI Crawler & llms.txt Monitor helps WordPress site owners stay visible in AI search engines like ChatGPT, Claude, Perplexity, and Gemini.
 
 Features:
-
 * Automatically serves a clean Markdown `/llms.txt` file with your key pages and recent articles.
 * Logs AI crawler visits locally in your database (no external API calls or tracking scripts).
 * Lightweight dashboard showing total AI bot crawls, top bots, and recently crawled URLs.
@@ -27,11 +26,6 @@ Features:
 1. Upload the `bramesh-ai-crawler-llms-monitor` folder to `/wp-content/plugins/`.
 2. Activate the plugin through the **Plugins** menu in WordPress.
 3. Visit **AI Crawler Monitor** in your admin menu and open `/llms.txt` to verify it is live.
-
-== Screenshots ==
-
-1. AI Crawler Monitor dashboard showing total crawls, top bots, recent logs, and CSV export.
-2. Live `/llms.txt` Markdown output and settings controls.
 
 == Changelog ==
 
